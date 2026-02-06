@@ -1,0 +1,210 @@
+.perfil-container {
+  padding: 40px 0;
+  background: #1e3a5f;
+  min-height: 100vh;
+}
+
+.perfil-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// FOTO Y NOMBRE - CENTRADOS ARRIBA
+.perfil-foto-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  .foto-perfil-wrapper {
+    margin-bottom: 25px;
+  }
+
+  .foto-perfil {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #007bff;
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 28px rgba(0, 123, 255, 0.3);
+      border-color: #0056b3;
+    }
+  }
+
+  .perfil-nombre-principal {
+    text-align: center;
+
+    h2 {
+      margin: 0;
+      font-size: 1.8rem;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .cargo {
+      margin: 8px 0 0 0;
+      color: #007bff;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+  }
+}
+
+// LÍNEA DIVISORA
+.section-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #007bff, transparent);
+}
+
+// SECCIÓN DE INFORMACIÓN
+.perfil-info-section {
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .info-item {
+    &.info-item-full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      margin: 0;
+      color: #333;
+      font-size: 1.1rem;
+      line-height: 1.6;
+
+      a {
+        color: #007bff;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #0056b3;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
+
+// SECCIÓN ADICIONAL
+.perfil-additional {
+  .info-section {
+    h3 {
+      font-size: 1.3rem;
+      color: #333;
+      margin-bottom: 15px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      color: #666;
+      line-height: 1.8;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+.habilidades-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    color: #555;
+    padding: 10px 0 10px 30px;
+    position: relative;
+    line-height: 1.8;
+    font-size: 0.95rem;
+
+    &:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #007bff;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .perfil-container {
+    padding: 20px 0;
+  }
+
+  .perfil-card {
+    padding: 25px;
+  }
+
+  .perfil-foto-section {
+    .foto-perfil {
+      width: 180px;
+      height: 180px;
+    }
+
+    .perfil-nombre-principal h2 {
+      font-size: 1.5rem;
+    }
+  }
+
+  .perfil-info-section {
+    .info-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  }
+
+  .perfil-additional {
+    .info-section h3 {
+      font-size: 1.1rem;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .perfil-card {
+    padding: 20px;
+  }
+
+  .perfil-foto-section {
+    margin-bottom: 20px;
+
+    .foto-perfil {
+      width: 150px;
+      height: 150px;
+    }
+
+    .perfil-nombre-principal h2 {
+      font-size: 1.3rem;
+    }
+  }
+}

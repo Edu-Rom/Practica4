@@ -1,0 +1,85 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">
+      <i class="bi bi-airplane"></i>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" routerLink="/" routerLinkActive="active">Home</a>
+        <a class="nav-link" routerLink="/perfil" routerLinkActive="active">Perfil</a>
+        <a class="nav-link" routerLink="/documentacion" routerLinkActive="active">Documentación</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="perfil-container">
+  <div class="container">
+    <div class="perfil-card">
+      <div class="text-center mb-5 perfil-foto-section">
+        <div class="foto-perfil-wrapper">
+          <img src="assets/images/perfil.jpeg" alt="Foto de perfil" class="foto-perfil" />
+        </div>
+        <div class="perfil-nombre-principal mt-4">
+          <h2>Eduardo Romero Olmos</h2>
+          <p class="cargo">Freelancer - Desarrollador Web</p>
+        </div>
+      </div>
+      <div class="perfil-info-section">
+        <div class="section-divider mb-5"></div>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Correo</label>
+            <p>
+              <a href="mailto:edurom@gmail.com">edurom@gmail.com</a>
+            </p>
+          </div>
+
+          <div class="info-item">
+            <label>Teléfono</label>
+            <p>
+              <a href="tel:2235456268">2235456268</a>
+            </p>
+          </div>
+
+          <div class="info-item">
+            <label>Fecha de Nacimiento</label>
+            <p>27 de Mayo de 2005</p>
+          </div>
+
+          <div class="info-item info-item-full">
+            <label>Dirección</label>
+            <p>Privada Lomas de Casa blanca, Casa Blanca, Puebla</p>
+          </div>
+        </div>
+      </div>
+      <div class="perfil-additional mt-5">
+        <div class="section-divider mb-5"></div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="info-section">
+              <h3>Acerca de</h3>
+              <p>Freelancer y estudiante de Ingeniería en Tecnologías de la Información. Apasionado por el desarrollo web y las nuevas tecnologías.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-section">
+              <h3>Habilidades</h3>
+              <ul class="habilidades-list">
+                <li>Angular & TypeScript</li>
+                <li>HTML & CSS/SCSS</li>
+                <li>Responsive Design</li>
+                <li>Bootstrap Framework</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

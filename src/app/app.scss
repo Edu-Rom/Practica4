@@ -1,0 +1,130 @@
+// Fondo global azul
+:host {
+  display: block;
+  background: #1e3a5f;
+  min-height: 100vh;
+}
+
+body {
+  background: #1e3a5f;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ================================
+   RESET BÁSICO
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   BODY GENERAL
+================================ */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-secondary);
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* ================================
+   HEADINGS (SIEMPRE BLANCOS)
+================================ */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* ================================
+   TEXTO GENERAL
+================================ */
+p, span, label {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ================================
+   LINKS
+================================ */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* ================================
+   CONTENEDORES
+================================ */
+.container {
+  padding: 1.5rem 2rem;
+}
+
+/* ================================
+   TARJETAS
+================================ */
+.card {
+  background-color: var(--bg-card);
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* ================================
+   BOTONES
+================================ */
+button {
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--accent-hover);
+}
+
+/* ================================
+   INPUTS
+================================ */
+input,
+textarea,
+select {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 0.65rem;
+  border-radius: 8px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9bb1ff;
+}
+
+/* ================================
+   SCROLLBAR (OPCIONAL)
+================================ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--accent);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--bg-secondary);
+}
